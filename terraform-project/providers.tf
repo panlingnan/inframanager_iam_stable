@@ -13,7 +13,7 @@
 #
 provider "volcenginecc" {
   region = "cn-beijing"
-  # endpoints = {
-  #   cloudcontrolapi = "open.stable.volcengineapi-test.com"
-  # }
+  endpoints = {
+    cloudcontrolapi = "open.stable.volcengineapi-test.com"
+  }
 }
